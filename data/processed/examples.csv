@@ -10,6 +10,10 @@ zin,upfront_saved_total,21400.0,t CO2,"as published (greisch_iabse2025, Section 
 zin,implied_area,116304.348,m2,upfront_saved_total / upfront_saved_per_m2; the paper doesn't state its area basis,F101,greisch_iabse2025
 zin,fig14_benchmark_total,65000.0,t CO2,"as published (greisch_iabse2025, Fig. 14)",F50,greisch_iabse2025
 zin,fig14_upfront_total,43500.0,t CO2,"as published (greisch_iabse2025, Fig. 14)",F50,greisch_iabse2025
+zin,fig14_upfront_structure,20000.0,t CO2,"as published (greisch_iabse2025, Fig. 14)",F50,greisch_iabse2025
+zin,fig14_benchmark_structure,41400.0,t CO2,"as published (greisch_iabse2025, Fig. 14)",F50,greisch_iabse2025
+zin,benchmark_structure_upfront,41400.0,t CO2,fig14_upfront_structure + upfront_saved_total; Fig. 14 by eye gives fig14_benchmark_structure,F50; F101,greisch_iabse2025
+zin,structure_upfront_cut_check,51.691,%,"upfront_saved_total / benchmark_structure_upfront, against the paper's about 50%",F50; F101,greisch_iabse2025
 zin,fig14_benchmark_area,115864.528,m2,fig14_benchmark_total / benchmark_upfront_per_m2,F50; F101,greisch_iabse2025
 zin,fig14_upfront_area,115384.615,m2,fig14_upfront_total / upfront_per_m2,F50,greisch_iabse2025
 zin,built_area_architects,115000.0,m2,as published (51n4e),F35,51n4e

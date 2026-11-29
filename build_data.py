@@ -1012,6 +1012,15 @@ def examples_table():
          ["zin.upfront_saved_total", "zin.upfront_saved_per_m2"]),
         given("zin", "fig14_benchmark_total"),
         given("zin", "fig14_upfront_total"),
+        given("zin", "fig14_upfront_structure"),
+        given("zin", "fig14_benchmark_structure"),
+        ("zin", "benchmark_structure_upfront", zin("fig14_upfront_structure") + zin("upfront_saved_total"), "t CO2",
+         "fig14_upfront_structure + upfront_saved_total; Fig. 14 by eye gives fig14_benchmark_structure",
+         ["zin.fig14_upfront_structure", "zin.upfront_saved_total"]),
+        ("zin", "structure_upfront_cut_check",
+         zin("upfront_saved_total") / (zin("fig14_upfront_structure") + zin("upfront_saved_total")) * 100, "%",
+         "upfront_saved_total / benchmark_structure_upfront, against the paper's about 50%",
+         ["zin.fig14_upfront_structure", "zin.upfront_saved_total"]),
         ("zin", "fig14_benchmark_area", zin("fig14_benchmark_total") * 1000 / benchmark, "m2",
          "fig14_benchmark_total / benchmark_upfront_per_m2",
          ["zin.fig14_benchmark_total", "zin.upfront_per_m2", "zin.upfront_saved_per_m2"]),
@@ -1114,7 +1123,7 @@ def examples_block(examples):
     v = examples.set_index(["example", "metric"])["value"]
     num = lambda x: int(x) if float(x).is_integer() else round(float(x), 3)
     return {
-        "zin": {m: num(v[("zin", m)]) for m in ["benchmark_upfront_per_m2", "upfront_per_m2", "upfront_saved_per_m2",
+        "zin": {m: num(v[("zin", m)]) for m in ["benchmark_structure_upfront", "fig14_upfront_structure",
                                                  "upfront_saved_total"]},
         "ikea": {m: num(v[("ikea", m)]) for m in ["food_waste_cut", "food_waste_cut_fy24", "meals_saved"]},
     }

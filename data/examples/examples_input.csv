@@ -6,6 +6,8 @@ zin,is,upfront_saved_total,21400,t CO2,"Structure kept, upfront (module A); one-
 zin,is,upfront_per_m2,377,kg CO2/m2,Construction stage (module A),greisch_iabse2025,F50,Section 5,confirmed,"The paper doesn't say whether this covers the structure or the whole building. Read as the whole building, 184 / (377 + 184) is 33%, the paper's whole-building cut"
 zin,could_have_been,fig14_benchmark_total,65000,t CO2,"Upfront carbon of the benchmark new build, all elements",greisch_iabse2025,F50,Fig. 14,confirmed,Read from the figure by eye
 zin,is,fig14_upfront_total,43500,t CO2,"ZIN's upfront carbon, all elements",greisch_iabse2025,F50,Fig. 14,confirmed,"About 43,500 t, read from the figure by eye"
+zin,is,fig14_upfront_structure,20000,t CO2,"ZIN's upfront carbon, foundations and load-bearing structure",greisch_iabse2025,F50,Fig. 14,confirmed,"About 20,000 t, read from the figure by eye; its foundations are near zero"
+zin,could_have_been,fig14_benchmark_structure,41400,t CO2,"Upfront carbon of the benchmark new build, foundations (about 5,800 t) and load-bearing structure",greisch_iabse2025,F50,Fig. 14,confirmed,"About 41,400 t, read from the figure by eye; finishes, facade and MEP are level with ZIN's"
 zin,is,structure_kept,171000,t,"Concrete structure retained, cores and basements",greisch_iabse2025,F100,Section 3.1,confirmed,"Cores plus basements make 170,000 t; the paper rounds"
 zin,is,structure_kept_cores,40000,t,Cores,greisch_iabse2025,,Section 3.1,confirmed,
 zin,is,structure_kept_basements,130000,t,Basements,greisch_iabse2025,,Section 3.1,confirmed,
