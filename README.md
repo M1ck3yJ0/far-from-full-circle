@@ -17,7 +17,7 @@ Commits are made under my name by Claude, and each is marked `Co-Authored-By: Cl
 - The ceilings are bounds, not forecasts. They consider every treated ton as recyclable, contaminated soil and mine waste included.
 - The rate is measured by weight, and weight isn't impact. The climate shares stop at the factory gate, so burning fuel isn't counted.
 - Whether a recycled ton replaces a new one is set by markets, and can be zero. The page assumes that half a ton is replaced, and `REPLACEMENT` in `build_data.py` sets it. Every table that depends on it gives all three cases.
-- The arithmetic is static, that is, using less material today also means less waste coming in later.
+- The arithmetic is static, that is, it holds waste at 2022's weight, though using less material today also means less waste later.
 
 ## Files
 ```
