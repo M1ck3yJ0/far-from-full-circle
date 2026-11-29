@@ -8,7 +8,7 @@ The rate can rise in only two ways: recycle more, or use less new material. On E
 
 ## How this was made
 
-The questions came from my first look at Eurostat's data on Ireland. It led to a few questions as I learned more, and I expanded my analysis to data on all of EU and worked them through with Claude (Anthropic) in brainstorming sessions. As I went through more and more of the research (see `research.md` for the full register), my ideas, questions and notes grew in complexity and I realized I needed more than just a dashboard or single-page infographic (which was the initial intent for Ireland's data). I then designed the ring (early sketches are hilarious) and chose more elements for visualizing rather than explaining in prose. Claude then wrote all the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all the subsequent work, refining and redrafting over many iterations.
+The questions came from my first look at Eurostat's data on Ireland. It led to a few questions as I learned more, and I expanded my analysis to data on all of EU and worked them through with Claude (Anthropic) in brainstorming sessions. As I went through more and more of the research (see `research.md` for the full register), my ideas, questions and notes grew in complexity and I realized I needed more than just a dashboard or single-page infographic (which was the initial intent for Ireland's data). I then designed the ring (early sketches are hilarious) and chose more elements for visualizing rather than explaining in prose. Claude then wrote all the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all my subsequent work, refining and redrafting over many iterations. The text in the story is authored by me, but the notes and methodology are Claude's draft based on my notes and direction.
 
 Commits are made under my name by Claude, and each is marked `Co-Authored-By: Claude`. `.claude/CLAUDE.md` holds the instructions it works under.
 
@@ -20,7 +20,7 @@ Commits are made under my name by Claude, and each is marked `Co-Authored-By: Cl
 - The arithmetic is static, that is, using less material today also means less waste coming in later.
 
 ## Files
-
+```
 build_data.py          builds every table in data/processed; its settings set the year and the replacement
 compare_years.py       [compares the tables between data years, for moving the page to 2024]
 data/raw/              Eurostat downloads, gzip-compressed (see data/raw/README.md)
@@ -28,7 +28,7 @@ data/examples/         datapoints for the page's examples, with their sources
 data/processed/        the tables the page uses; headline_numbers_2022.csv holds every card figure with its calculation
 research.md            the research register: every published finding the page cites, with its source
 dry_run_2024.md        [the runbook for a provisional run on 2024 data, never on the page]
-
+```
 The page itself, its charts and their code are in [M1ck3yJ0.github.io](https://github.com/M1ck3yJ0/M1ck3yJ0.github.io/tree/main/projects/far_from_full_circle).
 
 ## Sources
@@ -38,6 +38,7 @@ The page itself, its charts and their code are in [M1ck3yJ0.github.io](https://g
 - Every other source is in research.md and data/examples/sources.csv.
 
 ## Rebuild
-
+```
 pip install -r requirements.txt
 python build_data.py
+```
