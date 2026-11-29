@@ -26,7 +26,7 @@ zin,context,built_area_architects,115000,m2,Built surface,51n4e,F35,,Through sea
 zin,context,planned_preserved_share,65,%,"Existing materials to be preserved in place, as planned in 2021",befimmo2021,,,"Same measure as the paper's 62% reused on site. The 85% uses a different base, structural mass only"
 zin,context,planned_kept_or_recycled_share,95,%,"Existing materials to be preserved, reused or recycled, as planned in 2021",befimmo2021,,,Same measure as the paper's 94% (abstract 95%)
 zin,context,award_year,2025,year,Named best tall building worldwide,greisch_award2025,,,
-zin,context,completion_year,,year,Completion,,F35,,Not in the paper. Find before publishing
+zin,context,completion_year,,year,Completion,,F35,,Not in the paper
 ikea,could_have_been,baseline_food_waste,,g per cover,Production food waste at the 2017 baseline,ingka2022,,,"Ingka publishes the cut, not the baseline"
 ikea,is,food_waste_cut,57.8,%,"Production food waste in Ingka's IKEA stores, FY17 to the end of FY22 (August 31, 2022)",ingka_fy22,F36,"Pages 11, 14 and 64","The waste from IKEA's food service areas before food is sold, not plate leftovers. The 50% goal was first met at the end of 2021. The FY24 report measures it in grams per cover, so it's a cut in intensity, not tonnes. Tracked with WRI's Food Loss and Waste Standard"
 ikea,is,meals_saved,20000000,meals,"Cumulative, over the four years to 2022",ingka2022,F66,Headline,More than 20 million
@@ -49,7 +49,7 @@ ikea,context,winnow_meals_per_year_2022,36000000,meals,"All Winnow kitchens, per
 ikea,context,kitchen_waste_share_low,5,%,"Share of food purchased that most commercial kitchens waste, low end",winnow2026,,,
 ikea,context,kitchen_waste_share_high,15,%,"Same, high end",winnow2026,,,
 ikea,context,measuring_kitchens_cut,50,%,Typical cut in kitchens that measure their waste,winnow2026,,,Over 50%
-ikea,context,ingka_stake_in_winnow,2019,year,Ingka Investments took a minority stake in Winnow,ingka2022,,About Winnow,Disclose on the page
+ikea,context,ingka_stake_in_winnow,2019,year,Ingka Investments took a minority stake in Winnow,ingka2022,,About Winnow,
 library_of_things,is,members,36000,members,Tally to June 2025,lot_impact,,,
 library_of_things,is,rentals,68000,rentals,Tally to June 2025,lot_impact,,,
 library_of_things,is,sites,21,sites,As of June 2025,lot_impact,,,
