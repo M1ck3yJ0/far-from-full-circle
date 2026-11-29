@@ -28,7 +28,7 @@ build_data.py          builds every table in data/processed; its settings set th
 data/raw/              Eurostat downloads, gzip-compressed (see data/raw/README.md)
 data/examples/         datapoints for the page's examples, with their sources
 data/processed/        the tables the page uses; headline_numbers_2022.csv holds every card figure with its calculation
-research.md            the research register: every published finding the page cites, with its source and check status
+research.md            the research register: every published finding the page cites, with its source
 compare_years.py       lists what moves between two data years
 dry_run_2024.md        a provisional run on 2024 data, never on the page
 ```
