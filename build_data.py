@@ -92,8 +92,8 @@ FILES = {
     "generated": "env_wasgen_linear_2_0.csv.gz",          # waste generated, by activity
 }
 
-YEAR = 2022                      # latest year where every figure is reported
-DATA_AS_OF = "2026-10-28"        # latest Eurostat update among the files in data/raw
+YEAR = 2024                      # latest year where every figure is reported
+DATA_AS_OF = "2026-11-30"        # latest Eurostat update among the files in data/raw
 LATEST_STEP_YEAR = 2024          # last even year in the waterfall; may be estimated
 REPORTING_YEARS = list(range(2010, LATEST_STEP_YEAR + 1, 2))   # waste is reported in even years
 TREND_FROM, TREND_TO = 2012, YEAR
@@ -800,14 +800,14 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("steps_using_more_took_back", eu_steps.loc[eu_steps["consumption_change_pct"] >= 0, "consumption_effect_pts"].sum(),
          "change in rate", "consumption effects in steps when use rose"),
         ("pace_needed_per_year", (target * 100 - eu.rate_pct) / (2030 - YEAR), "change in rate a year", "(24 - rate) / 8"),
-        (f"rate_{B}", rate_at[B], "%", f"env_ac_cur, {B}: the newest published rate; imputed by Eurostat"),
+        (f"rate_{B}", rate_at[B], "%", f"env_ac_cur, {B}: the newest reported rate"),
         (f"rate_{S1}", rate_at[S1], "%", f"env_ac_cur, {S1}: the first year with country rates"),
         (f"rise_{S1}_{B}", rate_at[B] - rate_at[S1], "change in rate", f"rate in {B} - rate in {S1}"),
         (f"pace_needed_per_year_from_{B}", (target * 100 - rate_at[B]) / (2030 - B), "change in rate a year",
          f"(24 - rate in {B}) / {2030 - B}"),
         (f"ireland_rank_from_lowest_{YEAR}", rank_from_lowest("IE", YEAR), "rank", "env_ac_cur, 27 member states, 1 the lowest"),
         (f"ireland_rank_from_lowest_{B}", rank_from_lowest("IE", B), "rank",
-         "env_ac_cur, 27 member states, 1 the lowest; ties share the lower rank; imputed by Eurostat"),
+         "env_ac_cur, 27 member states, 1 the lowest; ties share the lower rank"),
         ("not_recycled_buried_share", not_recycled_share("EU27_2020", ["DSP_L", "RCV_B"]), "%",
          "env_wastrt: landfilled (D1, D5, D12) plus backfilled, over treated less recycled"),
         ("not_recycled_landfill_and_other_disposal_share", not_recycled_share("EU27_2020", ["DSP_L_OTH"]), "%",

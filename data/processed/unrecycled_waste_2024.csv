@@ -1,0 +1,225 @@
+geo,country,kind,unrecycled_kt,share_pct
+EU27_2020,EU,Mixed household and similar waste,73940.0,23.829
+EU27_2020,EU,Sorting residues and other mixed waste,85710.0,27.622
+EU27_2020,EU,Construction and demolition rubble,49350.0,15.904
+EU27_2020,EU,Ash and residues from burning and treating waste,52320.0,16.861
+EU27_2020,EU,"Chemical and medical waste, and sludges",17490.0,5.636
+EU27_2020,EU,"Metal, glass, paper, plastic, wood and textiles",24630.0,7.937
+EU27_2020,EU,"Food, plant waste and manure",6720.0,2.166
+EU27_2020,EU,Discarded vehicles and equipment,140.0,0.045
+AT,Austria,Mixed household and similar waste,1177.123,14.591
+AT,Austria,Sorting residues and other mixed waste,1763.728,21.862
+AT,Austria,Construction and demolition rubble,3019.036,37.423
+AT,Austria,Ash and residues from burning and treating waste,1049.208,13.006
+AT,Austria,"Chemical and medical waste, and sludges",663.936,8.23
+AT,Austria,"Metal, glass, paper, plastic, wood and textiles",383.796,4.757
+AT,Austria,"Food, plant waste and manure",10.49,0.13
+AT,Austria,Discarded vehicles and equipment,0.064,0.001
+BE,Belgium,Mixed household and similar waste,1978.434,28.357
+BE,Belgium,Sorting residues and other mixed waste,2442.747,35.011
+BE,Belgium,Construction and demolition rubble,37.921,0.544
+BE,Belgium,Ash and residues from burning and treating waste,428.925,6.148
+BE,Belgium,"Chemical and medical waste, and sludges",859.008,12.312
+BE,Belgium,"Metal, glass, paper, plastic, wood and textiles",1136.592,16.291
+BE,Belgium,"Food, plant waste and manure",93.041,1.334
+BE,Belgium,Discarded vehicles and equipment,0.323,0.005
+BG,Bulgaria,Mixed household and similar waste,523.078,9.041
+BG,Bulgaria,Sorting residues and other mixed waste,785.882,13.584
+BG,Bulgaria,Construction and demolition rubble,29.528,0.51
+BG,Bulgaria,Ash and residues from burning and treating waste,3642.509,62.959
+BG,Bulgaria,"Chemical and medical waste, and sludges",427.415,7.388
+BG,Bulgaria,"Metal, glass, paper, plastic, wood and textiles",267.834,4.629
+BG,Bulgaria,"Food, plant waste and manure",109.236,1.888
+BG,Bulgaria,Discarded vehicles and equipment,0.044,0.001
+CY,Cyprus,Mixed household and similar waste,203.074,32.664
+CY,Cyprus,Sorting residues and other mixed waste,388.84,62.545
+CY,Cyprus,Construction and demolition rubble,18.825,3.028
+CY,Cyprus,Ash and residues from burning and treating waste,1.719,0.277
+CY,Cyprus,"Chemical and medical waste, and sludges",4.314,0.694
+CY,Cyprus,"Metal, glass, paper, plastic, wood and textiles",3.376,0.543
+CY,Cyprus,"Food, plant waste and manure",1.549,0.249
+CY,Cyprus,Discarded vehicles and equipment,0.0,0.0
+CZ,Czechia,Mixed household and similar waste,,
+CZ,Czechia,Sorting residues and other mixed waste,720.894,
+CZ,Czechia,Construction and demolition rubble,1798.087,
+CZ,Czechia,Ash and residues from burning and treating waste,441.923,
+CZ,Czechia,"Chemical and medical waste, and sludges",,
+CZ,Czechia,"Metal, glass, paper, plastic, wood and textiles",,
+CZ,Czechia,"Food, plant waste and manure",,
+CZ,Czechia,Discarded vehicles and equipment,,
+DE,Germany,Mixed household and similar waste,14389.054,
+DE,Germany,Sorting residues and other mixed waste,17521.095,
+DE,Germany,Construction and demolition rubble,9768.671,
+DE,Germany,Ash and residues from burning and treating waste,12024.624,
+DE,Germany,"Chemical and medical waste, and sludges",4964.35,
+DE,Germany,"Metal, glass, paper, plastic, wood and textiles",,
+DE,Germany,"Food, plant waste and manure",1649.017,
+DE,Germany,Discarded vehicles and equipment,8.07,
+DK,Denmark,Mixed household and similar waste,2249.873,34.454
+DK,Denmark,Sorting residues and other mixed waste,1554.237,23.801
+DK,Denmark,Construction and demolition rubble,1753.36,26.851
+DK,Denmark,Ash and residues from burning and treating waste,113.741,1.742
+DK,Denmark,"Chemical and medical waste, and sludges",219.893,3.367
+DK,Denmark,"Metal, glass, paper, plastic, wood and textiles",241.736,3.702
+DK,Denmark,"Food, plant waste and manure",396.642,6.074
+DK,Denmark,Discarded vehicles and equipment,0.515,0.008
+EE,Estonia,Mixed household and similar waste,272.084,4.458
+EE,Estonia,Sorting residues and other mixed waste,82.4,1.35
+EE,Estonia,Construction and demolition rubble,177.599,2.91
+EE,Estonia,Ash and residues from burning and treating waste,4566.016,74.818
+EE,Estonia,"Chemical and medical waste, and sludges",963.057,15.781
+EE,Estonia,"Metal, glass, paper, plastic, wood and textiles",39.704,0.651
+EE,Estonia,"Food, plant waste and manure",1.894,0.031
+EE,Estonia,Discarded vehicles and equipment,0.05,0.001
+EL,Greece,Mixed household and similar waste,3294.746,49.47
+EL,Greece,Sorting residues and other mixed waste,2236.73,33.584
+EL,Greece,Construction and demolition rubble,15.332,0.23
+EL,Greece,Ash and residues from burning and treating waste,602.885,9.052
+EL,Greece,"Chemical and medical waste, and sludges",107.997,1.622
+EL,Greece,"Metal, glass, paper, plastic, wood and textiles",36.676,0.551
+EL,Greece,"Food, plant waste and manure",365.786,5.492
+EL,Greece,Discarded vehicles and equipment,0.0,0.0
+ES,Spain,Mixed household and similar waste,3930.786,14.764
+ES,Spain,Sorting residues and other mixed waste,15819.05,59.417
+ES,Spain,Construction and demolition rubble,3170.638,11.909
+ES,Spain,Ash and residues from burning and treating waste,1566.758,5.885
+ES,Spain,"Chemical and medical waste, and sludges",1123.633,4.22
+ES,Spain,"Metal, glass, paper, plastic, wood and textiles",789.479,2.965
+ES,Spain,"Food, plant waste and manure",183.406,0.689
+ES,Spain,Discarded vehicles and equipment,39.882,0.15
+FI,Finland,Mixed household and similar waste,,
+FI,Finland,Sorting residues and other mixed waste,,
+FI,Finland,Construction and demolition rubble,311.914,
+FI,Finland,Ash and residues from burning and treating waste,619.405,
+FI,Finland,"Chemical and medical waste, and sludges",,
+FI,Finland,"Metal, glass, paper, plastic, wood and textiles",,
+FI,Finland,"Food, plant waste and manure",,
+FI,Finland,Discarded vehicles and equipment,9.856,
+FR,France,Mixed household and similar waste,18053.936,29.939
+FR,France,Sorting residues and other mixed waste,10540.571,17.479
+FR,France,Construction and demolition rubble,20710.503,34.344
+FR,France,Ash and residues from burning and treating waste,995.006,1.65
+FR,France,"Chemical and medical waste, and sludges",2939.752,4.875
+FR,France,"Metal, glass, paper, plastic, wood and textiles",5171.421,8.576
+FR,France,"Food, plant waste and manure",1852.061,3.071
+FR,France,Discarded vehicles and equipment,39.865,0.066
+HR,Croatia,Mixed household and similar waste,785.298,57.602
+HR,Croatia,Sorting residues and other mixed waste,357.322,26.21
+HR,Croatia,Construction and demolition rubble,107.938,7.917
+HR,Croatia,Ash and residues from burning and treating waste,7.956,0.584
+HR,Croatia,"Chemical and medical waste, and sludges",17.802,1.306
+HR,Croatia,"Metal, glass, paper, plastic, wood and textiles",62.077,4.553
+HR,Croatia,"Food, plant waste and manure",24.91,1.827
+HR,Croatia,Discarded vehicles and equipment,0.005,0.0
+HU,Hungary,Mixed household and similar waste,1852.579,37.753
+HU,Hungary,Sorting residues and other mixed waste,1378.076,28.083
+HU,Hungary,Construction and demolition rubble,100.264,2.043
+HU,Hungary,Ash and residues from burning and treating waste,995.977,20.296
+HU,Hungary,"Chemical and medical waste, and sludges",169.059,3.445
+HU,Hungary,"Metal, glass, paper, plastic, wood and textiles",111.976,2.282
+HU,Hungary,"Food, plant waste and manure",294.741,6.006
+HU,Hungary,Discarded vehicles and equipment,4.495,0.092
+IE,Ireland,Mixed household and similar waste,876.724,20.17
+IE,Ireland,Sorting residues and other mixed waste,1273.948,29.308
+IE,Ireland,Construction and demolition rubble,315.143,7.25
+IE,Ireland,Ash and residues from burning and treating waste,1776.771,40.876
+IE,Ireland,"Chemical and medical waste, and sludges",40.264,0.926
+IE,Ireland,"Metal, glass, paper, plastic, wood and textiles",59.541,1.37
+IE,Ireland,"Food, plant waste and manure",4.356,0.1
+IE,Ireland,Discarded vehicles and equipment,0.006,0.0
+IT,Italy,Mixed household and similar waste,2987.395,15.449
+IT,Italy,Sorting residues and other mixed waste,10345.252,53.499
+IT,Italy,Construction and demolition rubble,1038.504,5.37
+IT,Italy,Ash and residues from burning and treating waste,2934.053,15.173
+IT,Italy,"Chemical and medical waste, and sludges",893.24,4.619
+IT,Italy,"Metal, glass, paper, plastic, wood and textiles",1043.993,5.399
+IT,Italy,"Food, plant waste and manure",94.625,0.489
+IT,Italy,Discarded vehicles and equipment,0.155,0.001
+LT,Lithuania,Mixed household and similar waste,16.109,1.463
+LT,Lithuania,Sorting residues and other mixed waste,796.067,72.315
+LT,Lithuania,Construction and demolition rubble,176.959,16.075
+LT,Lithuania,Ash and residues from burning and treating waste,15.883,1.443
+LT,Lithuania,"Chemical and medical waste, and sludges",19.896,1.807
+LT,Lithuania,"Metal, glass, paper, plastic, wood and textiles",64.951,5.9
+LT,Lithuania,"Food, plant waste and manure",10.711,0.973
+LT,Lithuania,Discarded vehicles and equipment,0.263,0.024
+LU,Luxembourg,Mixed household and similar waste,133.865,32.467
+LU,Luxembourg,Sorting residues and other mixed waste,60.782,14.742
+LU,Luxembourg,Construction and demolition rubble,51.077,12.388
+LU,Luxembourg,Ash and residues from burning and treating waste,25.361,6.151
+LU,Luxembourg,"Chemical and medical waste, and sludges",2.856,0.693
+LU,Luxembourg,"Metal, glass, paper, plastic, wood and textiles",129.692,31.455
+LU,Luxembourg,"Food, plant waste and manure",8.671,2.103
+LU,Luxembourg,Discarded vehicles and equipment,0.011,0.003
+LV,Latvia,Mixed household and similar waste,17.46,2.711
+LV,Latvia,Sorting residues and other mixed waste,445.011,69.097
+LV,Latvia,Construction and demolition rubble,22.139,3.438
+LV,Latvia,Ash and residues from burning and treating waste,9.354,1.452
+LV,Latvia,"Chemical and medical waste, and sludges",41.196,6.397
+LV,Latvia,"Metal, glass, paper, plastic, wood and textiles",21.63,3.359
+LV,Latvia,"Food, plant waste and manure",87.166,13.534
+LV,Latvia,Discarded vehicles and equipment,0.078,0.012
+MT,Malta,Mixed household and similar waste,194.312,
+MT,Malta,Sorting residues and other mixed waste,34.674,
+MT,Malta,Construction and demolition rubble,1054.266,
+MT,Malta,Ash and residues from burning and treating waste,0.253,
+MT,Malta,"Chemical and medical waste, and sludges",11.986,
+MT,Malta,"Metal, glass, paper, plastic, wood and textiles",,
+MT,Malta,"Food, plant waste and manure",21.154,
+MT,Malta,Discarded vehicles and equipment,0.003,
+NL,Netherlands,Mixed household and similar waste,4426.4,40.639
+NL,Netherlands,Sorting residues and other mixed waste,2843.1,26.103
+NL,Netherlands,Construction and demolition rubble,101.4,0.931
+NL,Netherlands,Ash and residues from burning and treating waste,347.5,3.19
+NL,Netherlands,"Chemical and medical waste, and sludges",1275.6,11.711
+NL,Netherlands,"Metal, glass, paper, plastic, wood and textiles",1099.4,10.094
+NL,Netherlands,"Food, plant waste and manure",776.2,7.126
+NL,Netherlands,Discarded vehicles and equipment,22.4,0.206
+PL,Poland,Mixed household and similar waste,824.341,3.444
+PL,Poland,Sorting residues and other mixed waste,5916.497,24.718
+PL,Poland,Construction and demolition rubble,3249.526,13.576
+PL,Poland,Ash and residues from burning and treating waste,13190.88,55.109
+PL,Poland,"Chemical and medical waste, and sludges",323.593,1.352
+PL,Poland,"Metal, glass, paper, plastic, wood and textiles",410.358,1.714
+PL,Poland,"Food, plant waste and manure",20.442,0.085
+PL,Poland,Discarded vehicles and equipment,0.262,0.001
+PT,Portugal,Mixed household and similar waste,4162.127,69.201
+PT,Portugal,Sorting residues and other mixed waste,484.038,8.048
+PT,Portugal,Construction and demolition rubble,728.479,12.112
+PT,Portugal,Ash and residues from burning and treating waste,100.199,1.666
+PT,Portugal,"Chemical and medical waste, and sludges",426.887,7.098
+PT,Portugal,"Metal, glass, paper, plastic, wood and textiles",86.994,1.446
+PT,Portugal,"Food, plant waste and manure",22.004,0.366
+PT,Portugal,Discarded vehicles and equipment,3.838,0.064
+RO,Romania,Mixed household and similar waste,3224.301,25.033
+RO,Romania,Sorting residues and other mixed waste,1903.736,14.78
+RO,Romania,Construction and demolition rubble,483.867,3.757
+RO,Romania,Ash and residues from burning and treating waste,5373.539,41.719
+RO,Romania,"Chemical and medical waste, and sludges",280.102,2.175
+RO,Romania,"Metal, glass, paper, plastic, wood and textiles",1218.429,9.46
+RO,Romania,"Food, plant waste and manure",396.373,3.077
+RO,Romania,Discarded vehicles and equipment,0.0,0.0
+SE,Sweden,Mixed household and similar waste,,
+SE,Sweden,Sorting residues and other mixed waste,3736.775,
+SE,Sweden,Construction and demolition rubble,,
+SE,Sweden,Ash and residues from burning and treating waste,,
+SE,Sweden,"Chemical and medical waste, and sludges",,
+SE,Sweden,"Metal, glass, paper, plastic, wood and textiles",,
+SE,Sweden,"Food, plant waste and manure",42.634,
+SE,Sweden,Discarded vehicles and equipment,,
+SI,Slovenia,Mixed household and similar waste,88.846,6.124
+SI,Slovenia,Sorting residues and other mixed waste,278.707,19.212
+SI,Slovenia,Construction and demolition rubble,466.587,32.163
+SI,Slovenia,Ash and residues from burning and treating waste,419.704,28.932
+SI,Slovenia,"Chemical and medical waste, and sludges",153.595,10.588
+SI,Slovenia,"Metal, glass, paper, plastic, wood and textiles",42.927,2.959
+SI,Slovenia,"Food, plant waste and manure",0.309,0.021
+SI,Slovenia,Discarded vehicles and equipment,0.0,0.0
+SK,Slovakia,Mixed household and similar waste,1177.101,46.746
+SK,Slovakia,Sorting residues and other mixed waste,326.486,12.966
+SK,Slovakia,Construction and demolition rubble,45.395,1.803
+SK,Slovakia,Ash and residues from burning and treating waste,563.111,22.363
+SK,Slovakia,"Chemical and medical waste, and sludges",127.842,5.077
+SK,Slovakia,"Metal, glass, paper, plastic, wood and textiles",245.109,9.734
+SK,Slovakia,"Food, plant waste and manure",31.455,1.249
+SK,Slovakia,Discarded vehicles and equipment,1.571,0.062

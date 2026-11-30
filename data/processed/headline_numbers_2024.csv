@@ -1,0 +1,182 @@
+metric,value,unit,calculation
+ring_closed,51.25,%,rate_pct / 24
+less_new_material_using_less_alone,55.587,%,ceilings: less_consumption_for_eu_target_today_pct
+less_new_material_at_70pct_recycled,26.666,%,ceilings: less_consumption_for_eu_target_70pct_recycled_pct; the same under both bounds
+waste_back_per_material_consumed,32.661,%,waste_treated_kt / consumption_kt
+treated_soil_rubble_rock_share,66.904,%,"env_wastrt TRT: W121 (construction and demolition) + W126, W127, W12B (soils, dredging spoils, other mineral) / TOTAL"
+rate_rebuilt,12.072,%,"waste_recycled_kt / (waste_recycled_kt + DMC), env_wastrt; no trade"
+rate_rebuilt_with_backfilling,15.301,%,"(recycled + backfilled) / (recycled + backfilled + DMC), env_wastrt; no trade"
+not_recycled_major_mineral_share,76.987,%,env_wastrt: (TOTAL - TOT_X_MIN) treated less recycled / TOTAL treated less recycled
+not_recycled_major_mineral_and_ash_share,81.601,%,"env_wastrt: as above, plus W124 (combustion) and W128_13 (mineral waste from waste treatment)"
+ireland_ring_closed,10.833,%,Ireland's rate_pct / 24
+ireland_less_using_less_alone,91.547,%,Ireland's less_consumption_for_eu_target_today_pct
+ireland_own_target_2030,12.0,%,Ireland's Circular Economy Strategy 2026 to 2028 (F106)
+ireland_ceiling_k0,10.026,%,"ceilings: Ireland's ceiling_k0_pct, every tonne recycled"
+ireland_ceiling_k05,10.424,%,"ceilings: Ireland's ceiling_k05_pct, every tonne recycled"
+ireland_ceiling_k1,10.854,%,"ceilings: Ireland's ceiling_k1_pct, every tonne recycled"
+ireland_less_for_own_target_70pct_recycled,40.712,%,ceilings: Ireland's less_consumption_for_ireland_target_70pct_recycled_pct; the same under both bounds
+recycled_share_to_close_k0,95.783,%,"(waste_recycled_kt + extra) / waste_treated_kt, extra = (24% x (U + DMC) - U) / (1 - 24% x (1 - 0.0)); over 100: can't"
+recycling_multiple_to_close_k0,2.279,times,(waste_recycled_kt + extra) / waste_recycled_kt
+less_new_material_to_close_k0,0.0,%,0.0 x extra / DMC: the new material recycling replaces when it alone closes the ring; blank if it can't
+rate_every_tonne_k0,24.787,%,(U + not yet recycled) / (U + DMC + (1 - 0.0) x not yet recycled)
+rate_70pct_recycled_k0,18.804,%,(U + extra at 70%) / (U + DMC + (1 - 0.0) x extra)
+replaced_at_70pct_k0,0.0,%,0.0 x extra recycled at 70% / DMC
+gone_without_at_70pct_k0,26.666,%,less_new_material_at_70pct_recycled - replaced_at_70pct_k0
+gone_without_per_1pct_recycled_k0,1.034,% per 1% of waste recycled,"each 1% of treated waste recycled: cut falls by 1% of T x 0.76 / 0.24 / DMC, and recycling stands in for 0.0 x 1% of T / DMC more"
+climate_cut_by_recycling_at_70pct_k0,0.0,%,"two_levers at 70%: climate impact removed by recycling alone, at each group's average impact per tonne"
+climate_cut_by_recycling_at_close_k0,0.0,%,recycling alone closing the ring: each group's share of its use replaced x its climate share
+climate_cut_by_recycling_at_close_mt_k0,0.0,Mt CO2e,climate_cut_by_recycling_at_close_k0 x climate_total
+countries_past_target_at_70pct_k0,6.0,countries,"rate at 70% recycled, recycling alone, at or above 24%"
+countries_short_at_70pct_k0,21.0,countries,"rate at 70% recycled, recycling alone, below 24%: those that still have to go without"
+recycled_share_to_close_k05,88.454,%,"(waste_recycled_kt + extra) / waste_treated_kt, extra = (24% x (U + DMC) - U) / (1 - 24% x (1 - 0.5)); over 100: can't"
+recycling_multiple_to_close_k05,2.104,times,(waste_recycled_kt + extra) / waste_recycled_kt
+less_new_material_to_close_k05,7.58,%,0.5 x extra / DMC: the new material recycling replaces when it alone closes the ring; blank if it can't
+rate_every_tonne_k05,26.687,%,(U + not yet recycled) / (U + DMC + (1 - 0.5) x not yet recycled)
+rate_70pct_recycled_k05,19.528,%,(U + extra at 70%) / (U + DMC + (1 - 0.5) x extra)
+replaced_at_70pct_k05,4.566,%,0.5 x extra recycled at 70% / DMC
+gone_without_at_70pct_k05,22.1,%,less_new_material_at_70pct_recycled - replaced_at_70pct_k05
+gone_without_per_1pct_recycled_k05,1.198,% per 1% of waste recycled,"each 1% of treated waste recycled: cut falls by 1% of T x 0.76 / 0.24 / DMC, and recycling stands in for 0.5 x 1% of T / DMC more"
+climate_cut_by_recycling_at_70pct_k05,2.016,%,"two_levers at 70%: climate impact removed by recycling alone, at each group's average impact per tonne"
+climate_cut_by_recycling_at_close_k05,3.346,%,recycling alone closing the ring: each group's share of its use replaced x its climate share
+climate_cut_by_recycling_at_close_mt_k05,96.692,Mt CO2e,climate_cut_by_recycling_at_close_k05 x climate_total
+countries_past_target_at_70pct_k05,8.0,countries,"rate at 70% recycled, recycling alone, at or above 24%"
+countries_short_at_70pct_k05,19.0,countries,"rate at 70% recycled, recycling alone, below 24%: those that still have to go without"
+recycled_share_to_close_k1,82.884,%,"(waste_recycled_kt + extra) / waste_treated_kt, extra = (24% x (U + DMC) - U) / (1 - 24% x (1 - 1.0)); over 100: can't"
+recycling_multiple_to_close_k1,1.972,times,(waste_recycled_kt + extra) / waste_recycled_kt
+less_new_material_to_close_k1,13.341,%,1.0 x extra / DMC: the new material recycling replaces when it alone closes the ring; blank if it can't
+rate_every_tonne_k1,28.903,%,(U + not yet recycled) / (U + DMC + (1 - 1.0) x not yet recycled)
+rate_70pct_recycled_k1,20.31,%,(U + extra at 70%) / (U + DMC + (1 - 1.0) x extra)
+replaced_at_70pct_k1,9.133,%,1.0 x extra recycled at 70% / DMC
+gone_without_at_70pct_k1,17.533,%,less_new_material_at_70pct_recycled - replaced_at_70pct_k1
+gone_without_per_1pct_recycled_k1,1.361,% per 1% of waste recycled,"each 1% of treated waste recycled: cut falls by 1% of T x 0.76 / 0.24 / DMC, and recycling stands in for 1.0 x 1% of T / DMC more"
+climate_cut_by_recycling_at_70pct_k1,4.031,%,"two_levers at 70%: climate impact removed by recycling alone, at each group's average impact per tonne"
+climate_cut_by_recycling_at_close_k1,5.889,%,recycling alone closing the ring: each group's share of its use replaced x its climate share
+climate_cut_by_recycling_at_close_mt_k1,170.178,Mt CO2e,climate_cut_by_recycling_at_close_k1 x climate_total
+countries_past_target_at_70pct_k1,9.0,countries,"rate at 70% recycled, recycling alone, at or above 24%"
+countries_short_at_70pct_k1,18.0,countries,"rate at 70% recycled, recycling alone, below 24%: those that still have to go without"
+eu_countries,27.0,countries,member states in the tables
+target,24.0,%,the EU's aim for 2030 (TARGETS)
+eea_recycled_share_2030,70.0,%,share of treated waste recycled in the EEA's 2030 scenario
+replacement,0.5,new t per recycled t,the page's assumed midpoint; the tables also carry 0 and 1
+cut_per_1pct_recycled,1.034,% per 1% of waste recycled,1% of T x 0.76 / 0.24 / DMC; the same at every replacement
+not_recycled_minerals_share,86.133,%,env_wassd: minerals' treated less recycled over all four groups'
+not_recycled_biomass_share,9.801,%,as above
+not_recycled_fossil_share,3.146,%,as above
+not_recycled_metals_share,0.921,%,as above
+climate_total,2890.0,Mt CO2e,"ETC CE Report 2025/3, Table 3-1, 2022"
+waterfall_change_2004_2024,4.1,change in rate,sum of EU steps
+pace_2004_2024_per_year,0.205,change in rate a year,(rate in 2024 - rate in 2004) / 20 years
+waterfall_recycling_2004_2024,2.495,change in rate,sum of recycling effects
+waterfall_using_less_2004_2024,1.605,change in rate,sum of consumption effects
+waterfall_recycling_share_2004_2024,60.859,%,waterfall_recycling / waterfall_change
+waterfall_using_less_share_2004_2024,39.141,%,waterfall_using_less / waterfall_change
+step_2008_2010_change,1.6,change in rate,trend_steps
+step_2008_2010_use_share,83.671,%,consumption effect / change
+step_2008_2010_use_change,-13.964,%,trend_steps
+step_2022_2024_change,0.8,change in rate,trend_steps; 2024 estimated
+step_2022_2024_use_share,83.616,%,consumption effect / change
+step_2022_2024_use_change,-6.183,%,trend_steps
+steps_using_less_added,2.864,change in rate,consumption effects in steps when use fell
+steps_using_more_took_back,-1.259,change in rate,consumption effects in steps when use rose
+pace_needed_per_year,1.95,change in rate a year,(24 - rate) / 8
+rate_2024,12.3,%,"env_ac_cur, 2024: the newest reported rate"
+rate_2010,10.7,%,"env_ac_cur, 2010: the first year with country rates"
+rise_2010_2024,1.6,change in rate,rate in 2024 - rate in 2010
+pace_needed_per_year_from_2024,1.95,change in rate a year,(24 - rate in 2024) / 6
+ireland_rank_from_lowest_2024,2.0,rank,"env_ac_cur, 27 member states, 1 the lowest"
+ireland_rank_from_lowest_2024,2.0,rank,"env_ac_cur, 27 member states, 1 the lowest; ties share the lower rank"
+not_recycled_buried_share,74.471,%,"env_wastrt: landfilled (D1, D5, D12) plus backfilled, over treated less recycled"
+not_recycled_landfill_and_other_disposal_share,65.211,%,"env_wastrt: D1 to D7 and D12, over treated less recycled"
+not_recycled_backfilled_share,22.904,%,"env_wastrt: backfilled, over treated less recycled"
+ireland_not_recycled_buried_share,86.592,%,"env_wastrt: as above, Ireland"
+ireland_not_recycled_backfilled_share,54.374,%,"env_wastrt: backfilled, over treated less recycled, Ireland"
+pace_2004_2024_per_year,0.205,change in rate a year,change over the steps / years
+use_per_person,13.308,t,DMC per person
+other_products_share,0.119,%,"DMC of other products and waste for final treatment (MF5, MF6) / DMC; left out of the shards"
+weight_shares_max_gap,2.81,%,largest gap between ETC Figure 3-4's weight shares and Eurostat's (weight_mix)
+use_per_person_a_day,36.46,kg,DMC per person x 1000 / 365
+use_per_person_to_close_by_using_less,7.398,t,per person x 59.3%
+threshold_recycled_per_tonne_today,0.14,t per t,U / DMC
+threshold_recycled_per_tonne_every_tonne,0.33,t per t,(U + not yet recycled) / DMC
+recycled_per_tonne_used_fossil,0.033,t per t,env_wassd recycled / DMC
+recycled_per_tonne_used_biomass,0.107,t per t,env_wassd recycled / DMC
+recycled_per_tonne_used_minerals,0.146,t per t,env_wassd recycled / DMC
+recycled_per_tonne_used_metals,0.262,t per t,env_wassd recycled / DMC
+minerals_share_of_recycled,61.836,%,"env_wassd recycled, minerals over the four groups"
+record_steps_use_fell,5.0,steps,EU two-year steps since 2004 with consumption falling
+record_steps_circular_use_rose_or_held,3.0,steps,of those
+record_circular_use_2012_2014,-0.576,%,trend_steps
+record_circular_use_2018_2020,-7.648,%,trend_steps
+record_minerals_use_2022_2024,-5.132,%,DMC; 2024 estimated
+record_minerals_waste_2022_2024,-4.025,%,env_wassd treated
+record_fossil_use_2022_2024,-18.335,%,DMC
+record_fossil_waste_2022_2024,1.513,%,env_wassd treated
+record_ireland_use_2010_2012,-14.297,%,trend_steps
+record_ireland_circular_use_2010_2012,-14.297,%,trend_steps
+record_finland_use_2022_2024,-13.092,%,trend_steps
+record_finland_circular_use_2022_2024,-13.092,%,trend_steps
+fall_2008_2010_minerals_share,77.067,%,"DMC fall, minerals over total"
+fall_2022_2024_fossil_share,56.888,%,"DMC fall, fossil over total"
+fall_2022_2024_minerals_share,42.91,%,"DMC fall, minerals over total"
+fall_2022_2024_biomass_change,46116.639,kt,"DMC, biomass 2024 less 2022"
+fossil_fall_2022_2024,224.576,Mt,DMC
+fossil_fall_coal_share,67.04,%,coal and other solids over all fossil
+fossil_imports_fall_2022_2024,112.99,Mt,imports
+gas_imports_fall_2022_2024,12.75,Mt,imports
+use_change_2025,3.421,%,"DMC, 2025 imputed by Eurostat"
+use_2025_returned_of_drop,51.901,%,2025 rise / 2022 to 2024 fall
+use_2025_rebound_minerals_share,64.193,%,minerals' rise over total rise
+use_2025_minerals_recovered,77.644,%,minerals' 2025 rise / their 2022 to 2024 fall
+use_2025_fossil_change,-1.811,%,DMC
+rate_with_no_fossil_fuels,14.411,%,"U / (U + DMC - fossil), recycling held"
+rate_with_no_fossil_or_metals,15.261,%,U / (U + DMC - fossil - metals)
+fossil_and_metals_share_of_cut,39.803,%,(fossil + metals) / cut to close
+cut_to_close_kt,3329449.259,kt,59.3% x DMC
+material_not_coming_back_kt,4033323.846,kt,DMC - waste treated
+cut_share_of_material_not_coming_back,82.549,%,cut / (DMC - waste treated)
+waste_exported_for_recycling_kt,34603.0,kt,"env_ac_sd, four groups"
+waste_imported_for_recycling_kt,47114.0,kt,"env_ac_sd, four groups"
+metals_exported_for_recycling_kt,17931.0,kt,env_ac_sd
+metals_imported_for_recycling_kt,6304.0,kt,env_ac_sd
+metals_exported_share_of_circular_use,18.501,%,metals exported for recycling / metals' circular use
+nl_rate_2024,29.4,%,published
+nl_use_per_person,8.037,t,DMC per person
+nl_exported_share,57.891,%,loop: exported / processed
+countries_exported_share_median,22.142,%,"loop, the 27 countries"
+nl_minerals_share_rank_lowest,1.0,rank,"weight_mix, 1 = least"
+nl_fossil_share_rank_highest,2.0,rank,"weight_mix, 1 = most"
+nl_step_2022_2024_change,3.3,change in rate,trend_steps; 2024 estimated
+nl_rate_2024,29.4,%,estimate
+nl_step_2022_2024_use_share,85.49,%,consumption effect / change
+nl_step_2022_2024_use_change,-13.136,%,trend_steps
+nl_fall_2022_2024_fossil_share,73.48,%,DMC fall
+nl_fall_2022_2024_gas_share,38.602,%,natural gas: extraction + imports - exports
+nl_step_2014_2016_change,4.0,change in rate,trend_steps
+nl_step_2014_2016_use_change,-12.201,%,trend_steps
+de_step_2022_2024_use_change,-13.738,%,trend_steps; DMC reported
+de_fall_2022_2024_minerals_share,51.025,%,"DMC fall, minerals over total; biomass rose, so the shares add to more than 100"
+de_fall_2022_2024_fossil_share,53.881,%,"DMC fall, fossil over total"
+de_fall_2022_2024_lignite_share,24.6,%,"DMC fall, lignite (MF411) over total"
+lv_step_2022_2024_use_change,-27.558,%,trend_steps; DMC reported
+lv_fall_2022_2024_biomass_share,46.482,%,"DMC fall, biomass over total"
+lv_fall_2022_2024_minerals_share,46.144,%,"DMC fall, minerals over total"
+lv_fall_2022_2024_biomass_and_minerals_share,92.627,%,"DMC fall, biomass plus minerals over total"
+se_recycled_outside_major_mineral_2020,7.245,Mt,"env_wastrt RCV_R, TOT_X_MIN"
+se_recycled_outside_major_mineral_2022,7.845,Mt,"env_wastrt RCV_R, TOT_X_MIN"
+se_extra_recycling_2020_2022_major_mineral_share,96.409,%,env_wastrt RCV_R: change in (TOTAL - TOT_X_MIN) over change in TOTAL; its kinds are confidential for 2022
+dk_extra_recycling_2020_2022_soil_rock_share,81.006,%,env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL
+fr_recycling_fall_2018_2020_soil_rock_share,67.386,%,"as above, of the fall; env_wastrt's recycled fell 26%, the card's 31% is circular use (trend_steps)"
+sk_extra_recycling_2018_2020_soil_rock_share,65.532,%,env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL
+fi_rate_2024_estimated,5.7,%,"env_ac_cur, imputed by Eurostat"
+fi_circular_use_2022_2024_change_estimated,-13.092,%,"trend_steps, from the estimated rate"
+fi_waste_recycled_2022_2024_change,-13.678,%,"env_wastrt RCV_R, TOTAL, 2024 as published October 2026"
+fi_rate_2024_if_circular_use_followed_waste,5.664,%,"U_2022 = rate / (100 - rate) x DMC_2022, scaled by env_wastrt's recycled 2024 / 2022; U / (U + DMC_2024)"
+ee_oil_shale_2018_2020_change,-42.331,%,"DMC, oil shale and tar sands (MF413)"
+ro_minerals_2018,314.258,Mt,DMC; total DMC imputed by Eurostat for 2009 to 2019
+ro_minerals_2020,444.784,Mt,DMC
+ro_minerals_2018_2020_change,41.535,%,DMC
+countries_used_less_2022_2024,22.0,countries,"trend_steps, 2022 to 2024: consumption_change_pct below 0"
+countries_rate_2024_estimated,0.0,countries,trend: a flag on Eurostat's 2024 rate
+countries_split_flagged,14.0,countries,waste_by_material: any material with a check
+minerals_imported_share,3.45,%,extra-EU imports of non-metallic minerals over their direct material input (env_ac_mfa)
+lu_waste_imported_for_recycling,2557.0,kt,waste_by_material: imported_for_recycling_kt over the four groups (env_ac_sd)
