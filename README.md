@@ -11,8 +11,8 @@ The rate can rise in only two ways: recycle more, or use less new material. On E
 The questions came from my first look at Eurostat's data on Ireland. It led to a few questions as I learned more, and I expanded my analysis to data on all of EU and worked them through with Claude (Anthropic) in brainstorming sessions. As I went through more and more of the research (see `research.md` for the full register), my ideas, questions and notes grew in complexity and I realized I needed more than just a dashboard or single-page infographic (which was the initial intent for Ireland's data). I then designed the ring (early sketches are hilarious) and chose more elements for visualizing rather than explaining in prose. Claude then wrote all the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all my subsequent work, refining and redrafting over many iterations. The text in the story is authored by me, but the notes and methodology are Claude's draft based on my notes and direction (reviewed by me).
 
 <p>
-  <img src="docs/sketches/ring_disc.jpg" height="300" alt="Pen sketch of a disc filled with pebble shapes, ringed by an arrow that almost closes on itself, under the words TRY TO CLOSE THE LOOP.">
-  <img src="docs/sketches/rate_split.jpg" height="300" alt="Pen sketch of a house with an arrow pointing up and an arrow pointing down inside it, and below it a tall arrow beside a short one.">
+  <img src="data/sketches/ring_disc.jpg" height="300">
+  <img src="data/sketches/rate_split.jpg" height="300">
 </p>
 
 *Comic relief: the ridiculous early sketches. Left, the ring and disc. Right, the rate split between recycling and material use.*
