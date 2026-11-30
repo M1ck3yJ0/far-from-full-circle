@@ -36,7 +36,7 @@ data/processed/        the tables the page uses; headline_numbers_2022.csv holds
 research.md            the research register: every published finding the page cites, with its source
 dry_run_2024.md        the runbook for a provisional run on 2024 data, not on the page
 ```
-The page itself, its charts and their code are in [M1ck3yJ0.github.io](https://github.com/M1ck3yJ0/M1ck3yJ0.github.io/tree/main/projects/far_from_full_circle).
+The page itself, its charts and all the code are [here](https://github.com/M1ck3yJ0/M1ck3yJ0.github.io/tree/main/projects/far_from_full_circle).
 
 ## Sources
 
