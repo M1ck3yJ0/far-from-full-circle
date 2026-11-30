@@ -6,9 +6,11 @@ The analysis behind [Far from Full Circle](https://milcahjoseph.com/projects/far
 
 The rate can rise in only two ways: recycle more, or use less new material. On Eurostat's data for 2022, neither gets the EU to 24% alone at any practical scale, and every route there takes less new material. The page has the numbers, and its Method and notes explain every one. But along the way, I ask some very pointed questions about the circularity rate itself, and what it really sees.
 
-## How this was made
+## How this was made and (gasp!) AI use
 
-The questions came from my first look at Eurostat's data on Ireland. It led to a few questions as I learned more, and I expanded my analysis to data on all of EU and worked them through with Claude (Anthropic) in brainstorming sessions. As I went through more and more of the research (see `research.md` for the full register), my ideas, questions and notes grew in complexity and I realized I needed more than just a dashboard or single-page infographic (which was the initial intent for Ireland's data). I then designed the ring (early sketches are hilarious) and chose more elements for visualizing rather than explaining in prose. Claude then wrote all the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all my subsequent work, refining and redrafting over many iterations. The text in the story is authored by me, the notes are Claude's draft based on my notes and direction (reviewed by me), headline figures were recalculated myself, and the rest of the model's outputs were spot-checked against the source data.
+The questions came from my first look at Eurostat's data on Ireland. That led to many more questions, the more I learned, and I expanded my analysis to data on all of EU. As I went through more of the research (see `research.md` for the full register), my ideas, questions and notes grew in complexity and I realized I needed more than just a dashboard or single-page infographic (which was the initial intent for Ireland's data). I then designed the ring (early sketches are hilarious) and chose the elements that required visualizing rather than explaining in prose. 
+ 
+Claude then wrote all the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all my subsequent work, refining and redrafting over many rounds of obsession. The story is authored by me, the appendices are Claude's draft based on my notes and direction (reviewed by me), headline figures I recalculated myself, and the rest of the model's outputs were spot-checked against the source data. Every figure comes from my model or a source I checked.
 
 <p>
   <img src="data/sketches/ring_disc.jpg" height="300">
@@ -17,7 +19,6 @@ The questions came from my first look at Eurostat's data on Ireland. It led to a
 
 *Comic relief: Left, the ring and disc. Right, the rate split between recycling and material use.*
 
-Commits are made under my name by Claude, and each is marked `Co-Authored-By: Claude`. `.claude/CLAUDE.md` holds the instructions it works under.
 
 ## What it can't say
 
