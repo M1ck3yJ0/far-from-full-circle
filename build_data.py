@@ -1055,9 +1055,10 @@ def examples_table():
          ["zin.existing_reused_on_site_share", "zin.existing_recycled_share"]),
         # IKEA's kitchens and its note
         given("ikea", "food_waste_cut"),
-        ("ikea", "heap_2022_share_of_2017", 100 - ikea("food_waste_cut"), "%",
-         "100 - food_waste_cut: 2022's heap's area as a share of 2017's (make_heaps.py)", ["ikea.food_waste_cut"]),
         given("ikea", "food_waste_cut_fy24"),
+        ("ikea", "heap_fy24_share_of_2017", 100 - ikea("food_waste_cut_fy24"), "%",
+         "100 - food_waste_cut_fy24: FY24's heap's area as a share of 2017's (make_heaps.py)", ["ikea.food_waste_cut_fy24"]),
+        given("ikea", "portions_saved_fy17_fy24"),
         given("ikea", "meals_saved"),
         given("ikea", "co2e_avoided"),
         given("ikea", "restaurants"),
@@ -1125,7 +1126,7 @@ def examples_block(examples):
     return {
         "zin": {m: num(v[("zin", m)]) for m in ["benchmark_structure_upfront", "fig14_upfront_structure",
                                                  "upfront_saved_total"]},
-        "ikea": {m: num(v[("ikea", m)]) for m in ["food_waste_cut", "food_waste_cut_fy24", "meals_saved"]},
+        "ikea": {m: num(v[("ikea", m)]) for m in ["food_waste_cut", "food_waste_cut_fy24", "meals_saved", "portions_saved_fy17_fy24"]},
     }
 
 

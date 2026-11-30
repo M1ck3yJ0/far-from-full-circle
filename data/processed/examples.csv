@@ -34,8 +34,9 @@ zin,tonnes_kept_per_tonne_co2,7.991,t per t CO2,structure_kept / upfront_saved_t
 zin,module_d_credit_per_m2,71.0,kg CO2/m2,whole_life_per_m2 - whole_life_with_credits_per_m2,,greisch_iabse2025
 zin,existing_reused_or_recycled_share,94.0,%,existing_reused_on_site_share + existing_recycled_share,,greisch_iabse2025
 ikea,food_waste_cut,57.8,%,"as published (ingka_fy22, Pages 11, 14 and 64)",F36,ingka_fy22
-ikea,heap_2022_share_of_2017,42.2,%,100 - food_waste_cut: 2022's heap's area as a share of 2017's (make_heaps.py),F36,ingka_fy22
 ikea,food_waste_cut_fy24,60.5,%,as published (ingka_fy24),F36,ingka_fy24
+ikea,heap_fy24_share_of_2017,39.5,%,100 - food_waste_cut_fy24: FY24's heap's area as a share of 2017's (make_heaps.py),F36,ingka_fy24
+ikea,portions_saved_fy17_fy24,37800000.0,portions,as published (ingka_fy24),F36,ingka_fy24
 ikea,meals_saved,20000000.0,meals,"as published (ingka2022, Headline)",F66,ingka2022
 ikea,co2e_avoided,36000.0,t CO2e,"as published (ingka2022, Body)",F66,ingka2022
 ikea,restaurants,400.0,restaurants,as published (wri_ikea),,wri_ikea
