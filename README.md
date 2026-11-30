@@ -15,7 +15,7 @@ The questions came from my first look at Eurostat's data on Ireland. It led to a
   <img src="data/sketches/rate_split.jpg" height="300">
 </p>
 
-*Comic relief: the ridiculous early sketches. Left, the ring and disc. Right, the rate split between recycling and material use.*
+*Comic relief: Left, the ring and disc. Right, the rate split between recycling and material use.*
 
 Commits are made under my name by Claude, and each is marked `Co-Authored-By: Claude`. `.claude/CLAUDE.md` holds the instructions it works under.
 
