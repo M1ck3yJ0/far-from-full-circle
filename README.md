@@ -12,6 +12,8 @@ The questions came from my first look at Eurostat's data on Ireland. That led to
  
 Claude then wrote the code, here and on the page, to my instructions, and drafted a preliminary version of the story from my notes, with placeholder charts, so I could moodboard. That was the base on which I did all my subsequent work, refining and redrafting over many rounds of obsession. The story is mine. The appendices are Claude's draft from my notes and direction, which I reviewed. I recalculated the headline figures myself and spot-checked the rest of the model's outputs against the source data, so every figure comes from my model or a source I checked.
 
+I began the analysis and build on Eurostat's reported figures for 2022 and imputed ones for 2024. I then rebased to the reported figures for 2024 on Nov 30, 2026, after the yearly dataset update.
+
 <p>
   <img src="data/sketches/ring_disc.jpg" height="300">
   <img src="data/sketches/rate_split.jpg" height="300">
