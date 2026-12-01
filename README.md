@@ -4,7 +4,7 @@ The analysis behind [Far from Full Circle](https://milcahjoseph.com/projects/far
 
 ## The finding
 
-The rate can rise in only two ways: recycle more, or use less new material. On Eurostat's data for 2022, neither gets the EU to 24% alone at any practical scale, and every route there takes less new material. The page has the numbers, and its Method and notes explain every one. But along the way, I ask some very pointed questions about the circularity rate itself, and what it really sees.
+The rate can rise in only two ways: recycle more, or use less new material. On Eurostat's data for 2024, neither gets the EU to 24% alone at any practical scale, and every route there takes less new material. The page has the numbers, and its Method and notes explain every one. But along the way, I ask some very pointed questions about the circularity rate itself, and what it really sees.
 
 ## How this was made and (gasp!) AI use
 
@@ -25,17 +25,19 @@ Claude then wrote the code, here and on the page, to my instructions, and drafte
 - The ceilings are bounds, not forecasts. They consider every treated ton as recyclable, contaminated soil and mine waste included.
 - The rate is measured by weight, and weight isn't impact. The climate shares stop at the factory gate, so burning fuel isn't counted.
 - Whether a recycled ton replaces a new one is set by markets, and can be zero. The page assumes that half a ton is replaced, and `REPLACEMENT` in `build_data.py` sets it. Every table that depends on it gives all three cases.
-- The arithmetic is static, that is, it holds waste at 2022's weight, though using less material today also means less waste later.
+- The arithmetic is static, that is, it holds waste at 2024's weight, though using less material today also means less waste later.
+- The climate shares are the ETC's for 2022 (the latest published data) applied to 2024's tons.
+- Romania hasn't published its 2024 waste data, so its figures are for 2022 and the EU's 2024 waste totals are imputed by Eurostat.
 
 ## Files
 ```
 build_data.py          builds every table in data/processed; its settings set the year and the replacement
-compare_years.py       compares the tables between data years, for moving the page to 2024
+compare_years.py       compares the tables between data years, for moving the page to a new one
 data/raw/              Eurostat downloads, gzip-compressed (see data/raw/README.md)
 data/examples/         datapoints for the page's examples, with their sources
-data/processed/        the tables the page uses; headline_numbers_2022.csv holds every card figure with its calculation
+data/processed/        headline_numbers_2024.csv holds every card figure with its calculation; the _2022 tables are kept for comparison
 research.md            the research register: every published finding the page cites, with its source
-dry_run_2024.md        the runbook for a provisional run on 2024 data, not on the page
+dry_run_2024.md        the runbook for moving to 2024 data, with its data quality decisions
 ```
 The page itself, its charts and all the code are [here](https://github.com/M1ck3yJ0/M1ck3yJ0.github.io/tree/main/projects/far_from_full_circle).
 
