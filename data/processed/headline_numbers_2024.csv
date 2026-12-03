@@ -5,6 +5,7 @@ less_new_material_at_70pct_recycled,26.666,%,ceilings: less_consumption_for_eu_t
 waste_back_per_material_consumed,32.661,%,waste_treated_kt / consumption_kt
 treated_soil_rubble_rock_share,66.904,%,"env_wastrt TRT: W121 (construction and demolition) + W126, W127, W12B (soils, dredging spoils, other mineral) / TOTAL"
 rate_rebuilt,12.072,%,"waste_recycled_kt / (waste_recycled_kt + DMC), env_wastrt; no trade"
+rate_rebuilt_net_of_trade,11.911,%,"(waste_recycled_kt + exported - imported for recycling) / (the same + DMC); env_wastrt, env_ac_sd's four groups"
 rate_rebuilt_with_backfilling,15.301,%,"(recycled + backfilled) / (recycled + backfilled + DMC), env_wastrt; no trade"
 not_recycled_major_mineral_share,76.987,%,env_wastrt: (TOTAL - TOT_X_MIN) treated less recycled / TOTAL treated less recycled
 not_recycled_major_mineral_and_ash_share,81.601,%,"env_wastrt: as above, plus W124 (combustion) and W128_13 (mineral waste from waste treatment)"

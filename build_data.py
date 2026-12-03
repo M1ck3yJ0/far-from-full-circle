@@ -698,6 +698,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
     major_mineral = left("TOTAL") - left("TOT_X_MIN")
     ash = left("W124") + left("W128_13")
     Rc, Bf = eu.waste_recycled_kt, eu.waste_backfilled_kt   # recycled, backfilled
+    traded = wm["exported_for_recycling_kt"].sum() - wm["imported_for_recycling_kt"].sum()   # net, for recycling
 
     def close_climate(k):   # climate impact removed when recycling alone closes the ring at replacement k
         need = (target * (U + D) - U) / (1 - target * (1 - k))
@@ -724,6 +725,8 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("treated_soil_rubble_rock_share", sum(wst[(c, "TRT")] for c in ["W121"] + SOIL_AND_ROCK) / wst[("TOTAL", "TRT")] * 100, "%",
          "env_wastrt TRT: W121 (construction and demolition) + W126, W127, W12B (soils, dredging spoils, other mineral) / TOTAL"),
         ("rate_rebuilt", Rc / (Rc + D) * 100, "%", "waste_recycled_kt / (waste_recycled_kt + DMC), env_wastrt; no trade"),
+        ("rate_rebuilt_net_of_trade", (Rc + traded) / (Rc + traded + D) * 100, "%",
+         "(waste_recycled_kt + exported - imported for recycling) / (the same + DMC); env_wastrt, env_ac_sd's four groups"),
         ("rate_rebuilt_with_backfilling", (Rc + Bf) / (Rc + Bf + D) * 100, "%",
          "(recycled + backfilled) / (recycled + backfilled + DMC), env_wastrt; no trade"),
         ("not_recycled_major_mineral_share", major_mineral / left("TOTAL") * 100, "%",
