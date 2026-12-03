@@ -3,8 +3,8 @@
 Reads Eurostat datasets from data/raw/ and writes these tables to
 data/processed/:
 
-    ceilings_2022.csv        every country's circularity rate and how far
-                             recycling alone could take it, in 2022, at each
+    ceilings_YEAR.csv        every country's circularity rate and how far
+                             recycling alone could take it, in YEAR, at each
                              replacement in REPLACEMENTS (columns end _k0,
                              _k05 or _k1)
     trend.csv                the same measures in every waste reporting year
@@ -12,43 +12,43 @@ data/processed/:
     material_vs_circular_use.csv
                              material use against circular use in every
                              reporting year, with both ceilings as circular use
-    trend_drivers.csv        what moved each country's rate from 2012 to 2022:
+    trend_drivers.csv        what moved each country's rate from 2012 to YEAR:
                              more recycling, or a change in consumption
     trend_steps.csv          the same split for every two-year step, from 2004
                              for the EU and from 2010 for each country
-    materials_2022.csv       what each country consumes, in kg per person a day
-    weight_mix_2022.csv      each country's consumption split into the four
+    materials_YEAR.csv       what each country consumes, in kg per person a day
+    weight_mix_YEAR.csv      each country's consumption split into the four
                              material groups the ring's shards draw, by weight
-    loop_2022.csv            where each country's processed material goes:
+    loop_YEAR.csv            where each country's processed material goes:
                              built into stock, burned or eaten, exported, spread
                              on land, or back as waste
-    flows_by_material_2022.csv
+    flows_by_material_YEAR.csv
                              the same, by material, for the EU and the 13
                              member states that publish it
-    levers_2022.csv          how much each lever would raise each country's
-                             2022 rate
-    two_levers_2022.csv      for the EU, the new material the 2030 target takes
-                             away at each share of waste recycled from 2022's to
+    levers_YEAR.csv          how much each lever would raise each country's
+                             rate in YEAR
+    two_levers_YEAR.csv      for the EU, the new material the 2030 target takes
+                             away at each share of waste recycled from YEAR's to
                              70%, how much of it recycling stands in for, and
                              what it removes, one row set per replacement
-    cut_by_recycling_2022.csv
+    cut_by_recycling_YEAR.csv
                              for the EU, the new material the 2030 target takes
-                             away at each share of waste recycled, from 2022's to
+                             away at each share of waste recycled, from YEAR's to
                              every tonne, the same at every replacement, and how
                              much of it recycling stands in for at each
-    waste_by_material_2022.csv
+    waste_by_material_YEAR.csv
                              waste treated, recycled and traded for recycling, by
                              material, with circular use and the waste not yet
                              recycled scaled to the rate's own totals
-    headline_numbers_2022.csv
+    headline_numbers_YEAR.csv
                              the figures the page's cards quote, each with its
                              calculation
-    unrecycled_waste_2022.csv
+    unrecycled_waste_YEAR.csv
                              waste treated but not recycled, other than soil and
                              rock, by kind of waste
-    footprint_2022.csv       what the EU's material footprint ends up as, and how
+    footprint_YEAR.csv       what the EU's material footprint ends up as, and how
                              much of each is investment or spending (EU only)
-    weight_vs_climate_2022.csv
+    weight_vs_climate_YEAR.csv
                              each material group's share of EU material use by
                              weight and by the climate impact of producing it,
                              and its impact per tonne against minerals' (EU
@@ -156,7 +156,7 @@ LOOP_FLOWS = {
 }
 FLOW_MATERIALS = {"Non-metallic minerals": "MF3", "Biomass": "MF1", "Fossil fuels": "MF4", "Metal ores": "MF2"}
 
-# Levers, as the change in the 2022 rate each brings with everything else unchanged
+# Levers, as the change in YEAR's rate each brings with everything else unchanged
 LEVERS = ["recycling_all_but_soil_rock", "recycling_every_tonne", "using_15pct_less", "using_no_fossil_fuels"]
 
 # Waste treated but not recycled, other than soil and rock, by kind (env_wastrt categories)
@@ -366,7 +366,7 @@ def load_generated():
 
 
 def levers_table(ceilings, mfa, households, names):
-    """The change in the 2022 rate each lever would bring, with everything else unchanged.
+    """The change in YEAR's rate each lever would bring, with everything else unchanged.
     Recycling levers keep consumption as it is; using less keeps recycling as it is."""
     fossil = mfa[(mfa["material"] == "MF4") & (mfa["unit"] == "THS_T") & in_data_year(mfa)].set_index("geo")["value"]
     rows = []
@@ -614,6 +614,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
     A, B = STEP_YEARS[-2], STEP_YEARS[-1]     # the latest two-year step
     N1 = B + 1                                # the year after it, imputed by Eurostat
     S0 = STEP_YEARS[0]
+    est = "; estimated" if B > YEAR else ""      # the latest step reaches past YEAR
     U, D, T = eu.circular_use_kt, eu.consumption_kt, eu.waste_treated_kt
     N = T - eu.waste_recycled_kt
     codes = ["TOTAL", "MF1", "MF2", "MF3", "MF4", "MF41", "MF411", "MF413", "MF422", "MF5", "MF6"]   # MF411 lignite, MF413 oil shale
@@ -794,7 +795,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("step_2008_2010_use_share", st.loc[("EU27_2020", 2008), "consumption_effect_pts"]
          / st.loc[("EU27_2020", 2008), "rate_change_pts"] * 100, "%", "consumption effect / change"),
         ("step_2008_2010_use_change", st.loc[("EU27_2020", 2008), "consumption_change_pct"], "%", "trend_steps"),
-        (f"step_{A}_{B}_change", st.loc[("EU27_2020", A), "rate_change_pts"], "change in rate", "trend_steps; 2024 estimated"),
+        (f"step_{A}_{B}_change", st.loc[("EU27_2020", A), "rate_change_pts"], "change in rate", f"trend_steps{est}"),
         (f"step_{A}_{B}_use_share", st.loc[("EU27_2020", A), "consumption_effect_pts"]
          / st.loc[("EU27_2020", A), "rate_change_pts"] * 100, "%", "consumption effect / change"),
         (f"step_{A}_{B}_use_change", st.loc[("EU27_2020", A), "consumption_change_pct"], "%", "trend_steps"),
@@ -802,7 +803,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
          "change in rate", "consumption effects in steps when use fell"),
         ("steps_using_more_took_back", eu_steps.loc[eu_steps["consumption_change_pct"] >= 0, "consumption_effect_pts"].sum(),
          "change in rate", "consumption effects in steps when use rose"),
-        ("pace_needed_per_year", (target * 100 - eu.rate_pct) / (2030 - YEAR), "change in rate a year", "(24 - rate) / 8"),
+        ("pace_needed_per_year", (target * 100 - eu.rate_pct) / (2030 - YEAR), "change in rate a year", f"(24 - rate) / {2030 - YEAR}"),
         (f"rate_{B}", rate_at[B], "%", f"env_ac_cur, {B}: the newest reported rate"),
         (f"rate_{S1}", rate_at[S1], "%", f"env_ac_cur, {S1}: the first year with country rates"),
         (f"rise_{S1}_{B}", rate_at[B] - rate_at[S1], "change in rate", f"rate in {B} - rate in {S1}"),
@@ -830,7 +831,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
          "%", "largest gap between ETC Figure 3-4's weight shares and Eurostat's (weight_mix)"),
         ("use_per_person_a_day", dmc("EU27_2020", "TOTAL", YEAR, "T_HAB") * 1000 / 365, "kg", "DMC per person x 1000 / 365"),
         ("use_per_person_to_close_by_using_less", dmc("EU27_2020", "TOTAL", YEAR, "T_HAB")
-         * eu.less_consumption_for_eu_target_today_pct / 100, "t", "per person x 59.3%"),
+         * eu.less_consumption_for_eu_target_today_pct / 100, "t", "per person x less_new_material_using_less_alone"),
         ("threshold_recycled_per_tonne_today", U / D, "t per t", "U / DMC"),
         ("threshold_recycled_per_tonne_every_tonne", (U + N) / D, "t per t", "(U + not yet recycled) / DMC"),
         *[(f"recycled_per_tonne_used_{k}", wm.loc[g, "recycled_kt"] / dmc("EU27_2020", FLOW_MATERIALS[g], YEAR),
@@ -842,7 +843,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("record_steps_circular_use_rose_or_held", int((fell["circular_use_change_pct"] >= 0).sum()), "steps", "of those"),
         ("record_circular_use_2012_2014", st.loc[("EU27_2020", 2012), "circular_use_change_pct"], "%", "trend_steps"),
         ("record_circular_use_2018_2020", st.loc[("EU27_2020", 2018), "circular_use_change_pct"], "%", "trend_steps"),
-        (f"record_minerals_use_{A}_{B}", (dmc("EU27_2020", "MF3", B) / dmc("EU27_2020", "MF3", A) - 1) * 100, "%", "DMC; 2024 estimated"),
+        (f"record_minerals_use_{A}_{B}", (dmc("EU27_2020", "MF3", B) / dmc("EU27_2020", "MF3", A) - 1) * 100, "%", f"DMC{est}"),
         (f"record_minerals_waste_{A}_{B}", (wassd[("MF3", B)] / wassd[("MF3", A)] - 1) * 100, "%", "env_wassd treated"),
         (f"record_fossil_use_{A}_{B}", (dmc("EU27_2020", "MF4", B) / dmc("EU27_2020", "MF4", A) - 1) * 100, "%", "DMC"),
         (f"record_fossil_waste_{A}_{B}", (wassd[("MF4", B)] / wassd[("MF4", A)] - 1) * 100, "%", "env_wassd treated"),
@@ -876,7 +877,7 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("rate_with_no_fossil_fuels", rate_with(U, no_fossil), "%", "U / (U + DMC - fossil), recycling held"),
         ("rate_with_no_fossil_or_metals", rate_with(U, no_fossil_metals), "%", "U / (U + DMC - fossil - metals)"),
         ("fossil_and_metals_share_of_cut", (D - no_fossil_metals) / cut_kt * 100, "%", "(fossil + metals) / cut to close"),
-        ("cut_to_close_kt", cut_kt, "kt", "59.3% x DMC"),
+        ("cut_to_close_kt", cut_kt, "kt", "less_new_material_using_less_alone x DMC"),
         ("material_not_coming_back_kt", D - T, "kt", "DMC - waste treated"),
         ("cut_share_of_material_not_coming_back", cut_kt / (D - T) * 100, "%", "cut / (DMC - waste treated)"),
         ("waste_exported_for_recycling_kt", wm["exported_for_recycling_kt"].sum(), "kt", "env_ac_sd, four groups"),
@@ -892,8 +893,8 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("nl_minerals_share_rank_lowest", int(mix["minerals_pct"].drop("EU27_2020").rank().loc["NL"]), "rank", "weight_mix, 1 = least"),
         ("nl_fossil_share_rank_highest", int(mix["fossil_pct"].drop("EU27_2020").rank(ascending=False).loc["NL"]), "rank",
          "weight_mix, 1 = most"),
-        (f"nl_step_{A}_{B}_change", st.loc[("NL", A), "rate_change_pts"], "change in rate", "trend_steps; 2024 estimated"),
-        (f"nl_rate_{B}", st.loc[("NL", A), "rate_to_pct"], "%", "estimate"),
+        (f"nl_step_{A}_{B}_change", st.loc[("NL", A), "rate_change_pts"], "change in rate", f"trend_steps{est}"),
+        (f"nl_rate_{B}", st.loc[("NL", A), "rate_to_pct"], "%", f"trend_steps{est}"),
         (f"nl_step_{A}_{B}_use_share", st.loc[("NL", A), "consumption_effect_pts"]
          / st.loc[("NL", A), "rate_change_pts"] * 100, "%", "consumption effect / change"),
         (f"nl_step_{A}_{B}_use_change", st.loc[("NL", A), "consumption_change_pct"], "%", "trend_steps"),
@@ -927,12 +928,12 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("dk_extra_recycling_2020_2022_soil_rock_share", soil_rock_share_of_change("DK", 2020, 2022), "%",
          "env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL"),
         ("fr_recycling_fall_2018_2020_soil_rock_share", soil_rock_share_of_change("FR", 2018, 2020), "%",
-         "as above, of the fall; env_wastrt's recycled fell 26%, the card's 31% is circular use (trend_steps)"),
+         "as above, of the fall; the card's fall in recycling is circular use's (trend_steps)"),
         ("sk_extra_recycling_2018_2020_soil_rock_share", soil_rock_share_of_change("SK", 2018, 2020), "%",
          "env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL"),
-        ("fi_rate_2024_estimated", st.loc[("FI", 2022), "rate_to_pct"], "%", "env_ac_cur, imputed by Eurostat"),
-        ("fi_circular_use_2022_2024_change_estimated", st.loc[("FI", 2022), "circular_use_change_pct"], "%",
-         "trend_steps, from the estimated rate"),
+        ("fi_rate_2024", st.loc[("FI", 2022), "rate_to_pct"], "%", "env_ac_cur"),
+        ("fi_circular_use_2022_2024_change", st.loc[("FI", 2022), "circular_use_change_pct"], "%",
+         "trend_steps"),
         ("fi_waste_recycled_2022_2024_change", (recycled("FI", 2024) / recycled("FI", 2022) - 1) * 100, "%",
          "env_wastrt RCV_R, TOTAL, 2024 as published October 2026"),
         ("fi_rate_2024_if_circular_use_followed_waste", rate_with(fi_u24, dmc("FI", "TOTAL", 2024)), "%",
@@ -956,6 +957,8 @@ def headline_table(ceilings, steps, two_levers, by_material, loop, mix, trend):
         ("lu_waste_imported_for_recycling", by_material[by_material["geo"] == "LU"]["imported_for_recycling_kt"].sum(), "kt",
          "waste_by_material: imported_for_recycling_kt over the four groups (env_ac_sd)"),
     ]
+    seen = set()      # a metric named twice, when the latest step ends in YEAR, is kept once
+    rows = [x for x in rows if not (x[0] in seen or seen.add(x[0]))]
     return pd.DataFrame(rows, columns=["metric", "value", "unit", "calculation"])
 
 

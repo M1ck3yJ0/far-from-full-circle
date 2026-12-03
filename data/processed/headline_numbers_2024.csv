@@ -74,29 +74,27 @@ waterfall_using_less_share_2004_2024,39.141,%,waterfall_using_less / waterfall_c
 step_2008_2010_change,1.6,change in rate,trend_steps
 step_2008_2010_use_share,83.671,%,consumption effect / change
 step_2008_2010_use_change,-13.964,%,trend_steps
-step_2022_2024_change,0.8,change in rate,trend_steps; 2024 estimated
+step_2022_2024_change,0.8,change in rate,trend_steps
 step_2022_2024_use_share,83.616,%,consumption effect / change
 step_2022_2024_use_change,-6.183,%,trend_steps
 steps_using_less_added,2.864,change in rate,consumption effects in steps when use fell
 steps_using_more_took_back,-1.259,change in rate,consumption effects in steps when use rose
-pace_needed_per_year,1.95,change in rate a year,(24 - rate) / 8
+pace_needed_per_year,1.95,change in rate a year,(24 - rate) / 6
 rate_2024,12.3,%,"env_ac_cur, 2024: the newest reported rate"
 rate_2010,10.7,%,"env_ac_cur, 2010: the first year with country rates"
 rise_2010_2024,1.6,change in rate,rate in 2024 - rate in 2010
 pace_needed_per_year_from_2024,1.95,change in rate a year,(24 - rate in 2024) / 6
 ireland_rank_from_lowest_2024,2.0,rank,"env_ac_cur, 27 member states, 1 the lowest"
-ireland_rank_from_lowest_2024,2.0,rank,"env_ac_cur, 27 member states, 1 the lowest; ties share the lower rank"
 not_recycled_buried_share,74.471,%,"env_wastrt: landfilled (D1, D5, D12) plus backfilled, over treated less recycled"
 not_recycled_landfill_and_other_disposal_share,65.211,%,"env_wastrt: D1 to D7 and D12, over treated less recycled"
 not_recycled_backfilled_share,22.904,%,"env_wastrt: backfilled, over treated less recycled"
 ireland_not_recycled_buried_share,86.592,%,"env_wastrt: as above, Ireland"
 ireland_not_recycled_backfilled_share,54.374,%,"env_wastrt: backfilled, over treated less recycled, Ireland"
-pace_2004_2024_per_year,0.205,change in rate a year,change over the steps / years
 use_per_person,13.308,t,DMC per person
 other_products_share,0.119,%,"DMC of other products and waste for final treatment (MF5, MF6) / DMC; left out of the shards"
 weight_shares_max_gap,2.81,%,largest gap between ETC Figure 3-4's weight shares and Eurostat's (weight_mix)
 use_per_person_a_day,36.46,kg,DMC per person x 1000 / 365
-use_per_person_to_close_by_using_less,7.398,t,per person x 59.3%
+use_per_person_to_close_by_using_less,7.398,t,per person x less_new_material_using_less_alone
 threshold_recycled_per_tonne_today,0.14,t per t,U / DMC
 threshold_recycled_per_tonne_every_tonne,0.33,t per t,(U + not yet recycled) / DMC
 recycled_per_tonne_used_fossil,0.033,t per t,env_wassd recycled / DMC
@@ -108,7 +106,7 @@ record_steps_use_fell,5.0,steps,EU two-year steps since 2004 with consumption fa
 record_steps_circular_use_rose_or_held,3.0,steps,of those
 record_circular_use_2012_2014,-0.576,%,trend_steps
 record_circular_use_2018_2020,-7.648,%,trend_steps
-record_minerals_use_2022_2024,-5.132,%,DMC; 2024 estimated
+record_minerals_use_2022_2024,-5.132,%,DMC
 record_minerals_waste_2022_2024,-4.025,%,env_wassd treated
 record_fossil_use_2022_2024,-18.335,%,DMC
 record_fossil_waste_2022_2024,1.513,%,env_wassd treated
@@ -132,7 +130,7 @@ use_2025_fossil_change,-1.811,%,DMC
 rate_with_no_fossil_fuels,14.411,%,"U / (U + DMC - fossil), recycling held"
 rate_with_no_fossil_or_metals,15.261,%,U / (U + DMC - fossil - metals)
 fossil_and_metals_share_of_cut,39.803,%,(fossil + metals) / cut to close
-cut_to_close_kt,3329449.259,kt,59.3% x DMC
+cut_to_close_kt,3329449.259,kt,less_new_material_using_less_alone x DMC
 material_not_coming_back_kt,4033323.846,kt,DMC - waste treated
 cut_share_of_material_not_coming_back,82.549,%,cut / (DMC - waste treated)
 waste_exported_for_recycling_kt,34603.0,kt,"env_ac_sd, four groups"
@@ -146,8 +144,7 @@ nl_exported_share,57.891,%,loop: exported / processed
 countries_exported_share_median,22.142,%,"loop, the 27 countries"
 nl_minerals_share_rank_lowest,1.0,rank,"weight_mix, 1 = least"
 nl_fossil_share_rank_highest,2.0,rank,"weight_mix, 1 = most"
-nl_step_2022_2024_change,3.3,change in rate,trend_steps; 2024 estimated
-nl_rate_2024,29.4,%,estimate
+nl_step_2022_2024_change,3.3,change in rate,trend_steps
 nl_step_2022_2024_use_share,85.49,%,consumption effect / change
 nl_step_2022_2024_use_change,-13.136,%,trend_steps
 nl_fall_2022_2024_fossil_share,73.48,%,DMC fall
@@ -166,10 +163,10 @@ se_recycled_outside_major_mineral_2020,7.245,Mt,"env_wastrt RCV_R, TOT_X_MIN"
 se_recycled_outside_major_mineral_2022,7.845,Mt,"env_wastrt RCV_R, TOT_X_MIN"
 se_extra_recycling_2020_2022_major_mineral_share,96.409,%,env_wastrt RCV_R: change in (TOTAL - TOT_X_MIN) over change in TOTAL; its kinds are confidential for 2022
 dk_extra_recycling_2020_2022_soil_rock_share,81.006,%,env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL
-fr_recycling_fall_2018_2020_soil_rock_share,67.386,%,"as above, of the fall; env_wastrt's recycled fell 26%, the card's 31% is circular use (trend_steps)"
+fr_recycling_fall_2018_2020_soil_rock_share,67.386,%,"as above, of the fall; the card's fall in recycling is circular use's (trend_steps)"
 sk_extra_recycling_2018_2020_soil_rock_share,65.532,%,env_wastrt RCV_R: change in W126 + W127 + W12B over change in TOTAL
-fi_rate_2024_estimated,5.7,%,"env_ac_cur, imputed by Eurostat"
-fi_circular_use_2022_2024_change_estimated,-13.092,%,"trend_steps, from the estimated rate"
+fi_rate_2024,5.7,%,env_ac_cur
+fi_circular_use_2022_2024_change,-13.092,%,trend_steps
 fi_waste_recycled_2022_2024_change,-13.678,%,"env_wastrt RCV_R, TOTAL, 2024 as published October 2026"
 fi_rate_2024_if_circular_use_followed_waste,5.664,%,"U_2022 = rate / (100 - rate) x DMC_2022, scaled by env_wastrt's recycled 2024 / 2022; U / (U + DMC_2024)"
 ee_oil_shale_2018_2020_change,-42.331,%,"DMC, oil shale and tar sands (MF413)"
