@@ -1199,6 +1199,9 @@ def page_data(ceilings, trend, steps, materials, mix, loop, flows_m, levers, unr
             "rate_70pct_recycled": r(x[f"rate_70pct_recycled_{PAGE_K}_pct"], 3),
             "rate_70pct_recycled_if_adding": r(x["rate_70pct_recycled_k0_pct"], 3),   # recycled tonnes replacing none
             "rate_without_soil_rock": r(x[f"rate_without_soil_rock_{PAGE_K}_pct"], 3),   # all but soil and rock recycled
+            # the most that could be, where soil and rock's recycling is unpublished
+            **({"rate_without_soil_rock_at_most": r(x[f"rate_without_soil_rock_at_most_{PAGE_K}_pct"], 3)}
+               if pd.notna(x[f"rate_without_soil_rock_at_most_{PAGE_K}_pct"]) else {}),
             "replaced_70pct_recycled": {name: r(x[f"replaced_by_recycling_for_{name}_target_70pct_recycled_{PAGE_K}_pct"], 3)
                                         for name in TARGETS},
             "gone_without_70pct_recycled": {name: r(x[f"gone_without_for_{name}_target_70pct_recycled_{PAGE_K}_pct"], 3)
@@ -1293,6 +1296,10 @@ def measures(geo, year, rate, consumption, waste):
     U = r / (1 - r) * dmc
     extra = treated - recycled                                # treated but not yet recycled
     extra_without_sr = (treated - sr_treated) - (recycled - sr_recycled)
+    # Where soil and rock's recycling is unpublished: the most the rest could add, with every
+    # recycled ton counted as soil and rock, so all the rest is still to recycle
+    extra_without_sr_max = ((treated - sr_treated) - np.maximum(0.0, recycled - sr_treated)
+                            if np.isnan(sr_recycled) else np.nan)
     extra_at_eea_share = np.maximum(0, EEA_RECYCLED_SHARE * treated - recycled)
 
     def ceiling(u):          # consumption unchanged
@@ -1341,6 +1348,7 @@ def measures(geo, year, rate, consumption, waste):
     for key, k in REPLACEMENTS.items():
         row[f"ceiling_{key}_pct"] = rate_at(extra, k)
         row[f"rate_without_soil_rock_{key}_pct"] = rate_at(extra_without_sr, k)
+        row[f"rate_without_soil_rock_at_most_{key}_pct"] = rate_at(extra_without_sr_max, k)   # unpublished split only
         row[f"rate_70pct_recycled_{key}_pct"] = rate_at(extra_at_eea_share, k)
         for name, target in TARGETS.items():
             need = (target * (U + dmc) - U) / (1 - target * (1 - k))   # extra recycled tonnes that close the ring alone
