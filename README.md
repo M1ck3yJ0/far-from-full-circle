@@ -2,6 +2,8 @@
 
 The analysis behind [Far from Full Circle](https://milcahjoseph.com/projects/far_from_full_circle/a_circularity_story.html), by Milcah M. Joseph: what it would take for the EU to get its circularity rate to 24% by 2030, and what that target really asks.
 
+The story is listed in the knowledge hub of the [European Circular Economy Stakeholder Platform](https://circulareconomy.europa.eu/platform/en/knowledge/far-full-circle-eu-using-right-measure-its-circularity-target).
+
 ## The finding
 
 The rate can rise in only two ways: recycle more, or use less new material. On Eurostat's data for 2024, neither gets the EU to 24% alone at any practical scale, and every route there takes less new material. The page has the numbers, and its Method and notes explain every one. But along the way, I ask some very pointed questions about the circularity rate itself, and what it really sees.
